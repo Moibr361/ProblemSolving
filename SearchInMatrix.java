@@ -29,6 +29,7 @@ public class SearchInMatrix {
             } else {
                 System.out.println("will take number");
             }
+
         }
 
 }
